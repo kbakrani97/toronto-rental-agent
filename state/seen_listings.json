@@ -3684,7 +3684,7 @@
     },
     "66666faba288c5f5": {
       "first_seen": "2026-09-03",
-      "last_seen": "2026-10-17",
+      "last_seen": "2026-12-16",
       "emailed": true,
       "url": "https://condos.ca/toronto/sussex-square-666-spadina-ave/unit-1611-C13741812",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
@@ -7002,7 +7002,7 @@
     },
     "95176baa67f63015": {
       "first_seen": "2026-09-24",
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-12-16",
       "emailed": true,
       "url": "https://condos.ca/toronto/neptune-neptune-2-at-waterpark-city-209-fort-york-blvd-215-fort-york-blvd/unit-1062-C13823596",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
@@ -12665,7 +12665,7 @@
     },
     "632d889e05ea17eb": {
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-16",
       "emailed": true,
       "url": "https://condos.ca/toronto/664-spadina-avenue-toronto/unit-505-C14153548",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
@@ -13169,7 +13169,7 @@
     },
     "99b595765458817f": {
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-16",
       "emailed": true,
       "url": "https://condos.ca/toronto/88-queen-condos-88-queen-st-e/unit-3708-C14164734",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
@@ -16732,7 +16732,7 @@
     },
     "00af6bf77b1d0a30": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "emailed": true,
       "url": "https://condos.ca/toronto/the-bartholomew-downtown-east-200-sackville-st/unit-514-C14243956",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
@@ -17562,6 +17562,90 @@
       "emailed": true,
       "url": "https://condos.ca/toronto/theatre-district-residence-8-30-widmer-st/unit-3627-C14258670",
       "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "15a93f2b479c9dd8": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://triconliving.com/apartment/the-taylor",
+      "site": "The Taylor (Tricon)"
+    },
+    "a823e8c9c3ee6233": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/quartz-spectra-75-queens-wharf-rd-85-queens-wharf-rd/unit-4305-C14262122",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "d2762a0230cae588": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/york-harbour-club-23-39-bastion-st-80-96-sloping-sky-mews-22-42-grand-magazine-st-181-195-fort-york-blvd/unit-632-C14261874",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "f72ff840410122b1": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/infinity-iv-the-final-phase-25-lower-simcoe-st/unit-1707-C14261790",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "e984ef0a12bf4249": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/chaz-yorkville-45-charles-st-e/unit-3101-C14261742",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "4ba761cbbe1b3af2": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/sussex-square-666-spadina-ave/unit-1208-C14261372",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "f272f1e730bbc98d": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/sussex-square-666-spadina-ave/unit-PH1-C14261376",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "363a3b07ef4545a5": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/spire-33-lombard-st/unit-3604-C14261266",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "a4a9ee3f56c9e5db": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/montage-cityplace-25-telegram-mews/unit-508-C14261206",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "e645fc0fd5a5abf7": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/theatre-district-residence-8-30-widmer-st/unit-4311-C14261070",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "58c41fd4459a48ac": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/trinity-park-lofts-901-queen-st-w/unit-202-C14260790",
+      "site": "Condos.ca (area: toronto/downtown/condos-for-rent)"
+    },
+    "cb0da17063309042": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "emailed": true,
+      "url": "https://condos.ca/toronto/liberty-lakeview-towers-65-87-east-liberty-st-6-pirandello-st/unit-510-C14261160",
+      "site": "Condos.ca (area: toronto/west-end/condos-for-rent)"
     }
   }
 }
